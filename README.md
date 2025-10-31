@@ -255,7 +255,7 @@ pepecoin-cli stop                   # Shutdown
 
 ```text
 Just fired up my #Pepecoin full node on [Windows/macOS]! 
-Supporting $PPC decentralization one block at a time. 
+Supporting $PEP decentralization one block at a time. 
 Sync complete — 12 peers connected! 🟢
 
 Guide: [link to this repo]
