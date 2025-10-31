@@ -1,6 +1,6 @@
 # Pepecoin Full Node Setup Guide for Windows & macOS  
 **GitHub README.md**  
-*Run a full node to support Pepecoin (PPC) decentralization — no mining required.*
+*Run a full node to support Pepecoin (PEP) decentralization — no mining required.*
 
 [![Pepecoin Core v1.1.0](https://img.shields.io/badge/Pepecoin%20Core-v1.1.0-green)](https://github.com/pepecoinppc/pepecoin/releases/tag/v1.1.0)  
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)  
